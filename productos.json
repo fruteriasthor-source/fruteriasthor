@@ -1,0 +1,114 @@
+{
+  "frutas": [
+    {
+      "id": "f1",
+      "nombre": "Manzana Red",
+      "descripcion": "Calidad Selección",
+      "precio": "$2.500 / kg",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    },
+    {
+      "id": "f2",
+      "nombre": "Banana Ecuatoriana",
+      "descripcion": "Punto Justo",
+      "precio": "$3.000 / kg",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    },
+    {
+      "id": "f4",
+      "nombre": "Mandarina",
+      "descripcion": "Las mas frescas",
+      "precio": "100",
+      "imagen": "./imagenes/frutas/mandarina.jpg",
+      "mostrarPrecio": false,
+      "activo": true
+    },
+    {
+      "id": "f5",
+      "nombre": "Frutilla",
+      "descripcion": "De la Huerta",
+      "precio": "$1.500 / un",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    }
+  ],
+  "verduras": [
+    {
+      "id": "v1",
+      "nombre": "Lechuga Capuchina",
+      "descripcion": "Crocante y Fresca",
+      "precio": "$1.500 / un",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    },
+        {
+      "id": "v2",
+      "nombre": "Tomate Redondo",
+      "descripcion": "Seleccionado y Fresco",
+      "precio": "$1.500 / un",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    },    {
+      "id": "v3",
+      "nombre": "Zanahoria",
+      "descripcion": "De Huerta",
+      "precio": "$1.500 / un",
+      "mostrarPrecio": false,
+      "imagen": "./imagenes/verduras/zanahoria.JPG",
+      "activo": true
+    },    {
+      "id": "v4",
+      "nombre": "Papa Cepillada",
+      "descripcion": "Primera Calidad",
+      "precio": "$1.500 / un",
+      "mostrarPrecio": false,
+      "imagen": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&auto=format&fit=crop&q=80",
+      "activo": true
+    }
+  ],
+  "otros": [
+    {
+      "id": "o1",
+      "nombre": "Huevos de Gallina",
+      "descripcion": "Frescos y de Calidad",
+      "precio": "$5.000 / Maple",
+      "mostrarPrecio": false,
+      "imagen": "./imagenes/otros/huevos_gallina.jpg",
+      "activo": true
+    },
+    {
+      "id": "o2",
+      "nombre": "Leña de Eucalipto",
+      "descripcion": "Ideal para Asados y Estufas",
+      "precio": "$4.000 / Bolsa",
+      "mostrarPrecio": false,
+      "imagen": "./imagenes/otros/leña_eucalipto.jpg",
+      "activo": true
+    },
+    {
+      "id": "o3",
+      "nombre": "Carbon Vegetal",
+      "descripcion": "Perfecto para Parrillas y Asados",
+      "precio": "$6.000 / Bolsa",
+      "mostrarPrecio": false,
+      "imagen": "./imagenes/otros/carbon_vegetal.jpg",
+      "activo": true
+    },
+    {
+      "id": "o4",
+      "nombre": "Alimento para Mascotas",
+      "descripcion": "Nutritivo y Delicioso",
+      "precio": "$2.000 / un",
+      "mostrarPrecio": false,
+      "imagen": "./imagenes/otros/alimento_mascotas.jpg",
+      "activo": true
+    }
+  ]
+}

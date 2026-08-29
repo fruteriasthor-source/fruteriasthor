@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutas - Frutería Thor</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="fixed-bg"></div>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <h1 class="logo">Frutería Thor</h1>
+            </a>
+            <nav class="nav">
+                <a href="index.html#quienes-somos" class="nav-btn">Quiénes Somos</a>
+                <a href="index.html#productos" class="nav-btn">Inicio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section section-page">
+            <a href="index.html#productos" class="back-link">← Volver al inicio</a>
+            
+            <h2 class="section-title">Nuestras Frutas</h2>
+
+            <div class="product-grid" id="catalogo"></div>
+
+            <script>
+                fetch('productos.json')
+                    .then(res => res.json())
+                    .then(data => {
+                        const contenedor = document.getElementById('catalogo');
+                        data.frutas.filter(p => p.activo).forEach(p => {
+                            contenedor.innerHTML += `
+                                <article class="product-card">
+                                    <img src="${p.imagen}" alt="${p.nombre}" class="product-img">
+                                    <h4>${p.nombre}</h4>
+                                    <p class="product-desc">${p.descripcion}</p>
+                                    <p class="product-price ${p.mostrarPrecio ? '' : 'ocultar-precio'}">${p.precio}</p>
+                                </article>
+                            `;
+                        });
+                    });
+            </script>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Frutería Thor - Tandil, Buenos Aires.</p>
+    </footer>
+
+</body>
+</html>
